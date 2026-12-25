@@ -4,12 +4,13 @@
    PREMIUM NAVY, CREAM AND ORANGE THEME
 ========================================= */
 
-/* HOMEPAGE BACKGROUND */
+/* GLOBAL HOMEPAGE */
 
 .bhakti-home {
     background: #f8f5ef;
     color: #354052;
     min-height: 100vh;
+    margin: 0;
 }
 
 /* HEADER */
@@ -42,30 +43,21 @@
     gap: 15px;
 }
 
-.bhakti-brand > a {
-    color: white;
-    font-size: 25px;
-    font-weight: 800;
-    letter-spacing: 1px;
-}
-
-.bhakti-brand > a span {
-    color: #e99558;
-}
-
 .brand-details {
     border-left: 1px solid rgba(255,255,255,0.25);
     padding-left: 15px;
 }
 
-.brand-details h3 {
+.brand-details span {
+    display: block;
     color: white;
-    font-size: 14px;
-    font-weight: 700;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 1px;
 }
 
-.brand-details p,
 .brand-details small {
+    display: block;
     color: #b9c2cf;
     font-size: 11px;
     line-height: 1.5;
@@ -78,12 +70,15 @@
     align-items: center;
     gap: 24px;
     list-style: none;
+    margin: 0;
+    padding: 0;
 }
 
 .bhakti-links a {
     color: #d9dfe8;
     font-size: 14px;
     font-weight: 600;
+    text-decoration: none;
     transition: all 0.3s ease;
 }
 
@@ -99,6 +94,7 @@
     border-radius: 5px;
     font-size: 13px;
     font-weight: 700;
+    text-decoration: none;
     white-space: nowrap;
     transition: all 0.3s ease;
 }
@@ -128,24 +124,12 @@
     max-width: 670px;
 }
 
-/* INTRO TEXT */
-
 .bhakti-intro {
-    display: flex;
-    align-items: center;
-    gap: 12px;
     color: #bd713d;
     font-size: 12px;
     font-weight: 800;
     letter-spacing: 3px;
     margin-bottom: 22px;
-}
-
-.bhakti-intro span {
-    display: inline-block;
-    width: 35px;
-    height: 2px;
-    background: #e99558;
 }
 
 /* MAIN HEADING */
@@ -156,24 +140,15 @@
     font-size: clamp(44px, 5.2vw, 68px);
     font-weight: 700;
     line-height: 1.16;
-    margin-bottom: 25px;
+    margin: 0 0 25px;
 }
 
-.home-heading span {
+.home-heading .bhakti-name {
+    display: block;
     color: #e99558;
-}
-
-/* NAME */
-
-.bhakti-name {
-    color: #354052;
-    font-size: 23px;
-    margin-bottom: 8px;
-}
-
-.bhakti-name strong {
-    color: #101c30;
+    font-size: inherit;
     font-weight: 800;
+    margin-top: 8px;
 }
 
 /* ROLE */
@@ -182,7 +157,7 @@
     color: #bd713d;
     font-size: 17px;
     font-weight: 700;
-    margin-bottom: 18px;
+    margin: 0 0 18px;
 }
 
 /* DESCRIPTION */
@@ -192,7 +167,7 @@
     color: #687587;
     font-size: 15px;
     line-height: 1.9;
-    margin-bottom: 28px;
+    margin: 0 0 28px;
 }
 
 /* BUTTONS */
@@ -203,8 +178,8 @@
     gap: 15px;
 }
 
-.bhakti-btn-primary,
-.bhakti-btn-secondary {
+.primary-btn,
+.secondary-btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -213,28 +188,29 @@
     border-radius: 5px;
     font-size: 14px;
     font-weight: 700;
+    text-decoration: none;
     transition: all 0.3s ease;
 }
 
-.bhakti-btn-primary {
+.primary-btn {
     background: #101c30;
     color: white;
     border: 2px solid #101c30;
 }
 
-.bhakti-btn-primary:hover {
+.primary-btn:hover {
     background: #e99558;
     border-color: #e99558;
     transform: translateY(-3px);
 }
 
-.bhakti-btn-secondary {
+.secondary-btn {
     background: transparent;
     color: #101c30;
     border: 2px solid #101c30;
 }
 
-.bhakti-btn-secondary:hover {
+.secondary-btn:hover {
     background: #101c30;
     color: white;
     transform: translateY(-3px);
@@ -246,13 +222,12 @@
     margin-top: 35px;
 }
 
-.bhakti-social > span {
-    display: block;
+.bhakti-social > p {
     color: #101c30;
     font-size: 11px;
     font-weight: 800;
     letter-spacing: 2px;
-    margin-bottom: 14px;
+    margin: 0 0 14px;
 }
 
 .bhakti-social-icons {
@@ -272,6 +247,7 @@
     border: 1px solid #e8e3da;
     border-radius: 50%;
     font-size: 17px;
+    text-decoration: none;
     transition: all 0.3s ease;
 }
 
@@ -300,6 +276,9 @@
     padding: 9px;
     position: relative;
     z-index: 2;
+    box-sizing: border-box;
+    object-fit: cover;
+    object-position: center top;
     background: white;
     border: 1px solid #e99558;
     border-radius: 14px;
@@ -311,14 +290,6 @@
 
 .bhakti-photo:hover {
     transform: translateY(-7px);
-}
-
-.bhakti-photo img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center top;
-    border-radius: 9px;
 }
 
 /* DECORATIVE CIRCLE */
@@ -377,24 +348,11 @@
 }
 
 .explore-heading {
-    text-align: center;
-    margin-bottom: 35px;
-}
-
-.explore-heading h2 {
     color: #101c30;
     font-family: 'Playfair Display', serif;
     font-size: 38px;
-    margin-bottom: 10px;
-}
-
-.explore-heading h2 span {
-    color: #e99558;
-}
-
-.explore-heading p {
-    color: #78818d;
-    font-size: 14px;
+    text-align: center;
+    margin: 0 0 35px;
 }
 
 /* CARDS */
@@ -404,7 +362,7 @@
     width: 100%;
     margin: auto;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 23px;
 }
 
@@ -426,21 +384,6 @@
     border-color: #e99558;
 }
 
-.card-heading {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    color: #bd713d;
-    font-size: 11px;
-    font-weight: 800;
-    letter-spacing: 1px;
-    margin-bottom: 25px;
-}
-
-.card-heading i {
-    font-size: 15px;
-}
-
 .card-icon {
     width: 55px;
     height: 55px;
@@ -458,14 +401,7 @@
     color: #101c30;
     font-family: 'Playfair Display', serif;
     font-size: 23px;
-    margin-bottom: 10px;
-}
-
-.bhakti-card p {
-    color: #78818d;
-    font-size: 13px;
-    line-height: 1.8;
-    margin-bottom: 20px;
+    margin: 0 0 18px;
 }
 
 .card-link {
@@ -475,6 +411,7 @@
     color: #bd713d;
     font-size: 13px;
     font-weight: 800;
+    text-decoration: none;
     transition: all 0.3s ease;
 }
 
@@ -497,11 +434,7 @@
     font-size: 24px;
     font-weight: 800;
     letter-spacing: 2px;
-    margin-bottom: 8px;
-}
-
-.footer-name span {
-    color: #e99558;
+    margin: 0 0 8px;
 }
 
 .bhakti-footer p {
@@ -515,11 +448,6 @@
     height: 1px;
     background: rgba(255,255,255,0.15);
     margin: 22px auto;
-}
-
-.bhakti-footer small {
-    color: #9da8b8;
-    font-size: 12px;
 }
 
 /* TABLET RESPONSIVE */
@@ -548,6 +476,7 @@
     }
 
     .bhakti-cards {
+        grid-template-columns: repeat(2, 1fr);
         gap: 15px;
     }
 }
@@ -561,12 +490,13 @@
         flex-wrap: wrap;
     }
 
-    .bhakti-brand > a {
-        font-size: 21px;
+    .brand-details {
+        border-left: none;
+        padding-left: 0;
     }
 
-    .brand-details {
-        display: none;
+    .brand-details span {
+        font-size: 19px;
     }
 
     .bhakti-contact {
@@ -574,30 +504,16 @@
     }
 
     .bhakti-links {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        padding: 15px 25px;
-        background: #101c30;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 0;
-    }
-
-    .bhakti-links.show {
         display: flex;
-    }
-
-    .bhakti-links li {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
         width: 100%;
+        padding: 0 0 15px;
     }
 
     .bhakti-links a {
-        display: block;
-        width: 100%;
-        padding: 12px 0;
+        font-size: 12px;
     }
 
     .bhakti-hero {
@@ -613,17 +529,12 @@
     }
 
     .bhakti-intro {
-        justify-content: center;
         font-size: 10px;
         letter-spacing: 2px;
     }
 
     .home-heading {
         font-size: 43px;
-    }
-
-    .bhakti-name {
-        font-size: 20px;
     }
 
     .bhakti-role {
@@ -671,17 +582,11 @@
         left: 0;
     }
 
-    .floating-note {
-        bottom: 0;
-        left: -5px;
-        font-size: 11px;
-    }
-
     .bhakti-explore {
         padding: 40px 5%;
     }
 
-    .explore-heading h2 {
+    .explore-heading {
         font-size: 30px;
     }
 
@@ -703,17 +608,14 @@
         font-size: 35px;
     }
 
-    .bhakti-name {
-        font-size: 18px;
-    }
-
     .bhakti-buttons {
         flex-direction: column;
     }
 
-    .bhakti-btn-primary,
-    .bhakti-btn-secondary {
+    .primary-btn,
+    .secondary-btn {
         width: 100%;
+        box-sizing: border-box;
     }
 
     .bhakti-visual {
@@ -726,7 +628,7 @@
         height: 280px;
     }
 
-    .explore-heading h2 {
+    .explore-heading {
         font-size: 27px;
     }
 }
