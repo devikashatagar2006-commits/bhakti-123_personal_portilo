@@ -19,6 +19,75 @@
     <link rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
+    <!-- HOMEPAGE DESIGN FIXES -->
+    <style>
+
+        /* REDUCE EXTRA SPACE IN HERO SECTION */
+
+        .bhakti-hero {
+            min-height: auto !important;
+            padding-top: 45px !important;
+            padding-bottom: 20px !important;
+            margin-bottom: 0 !important;
+        }
+
+        /* REMOVE EXTRA SPACE BEFORE EXPLORE SECTION */
+
+        .bhakti-explore {
+            margin-top: 0 !important;
+            padding-top: 25px !important;
+        }
+
+        /* PROFILE PHOTO BORDER */
+
+        .bhakti-photo {
+            border: 2px solid #dfb98e !important;
+            border-radius: 20px !important;
+            padding: 5px !important;
+            background: #ffffff !important;
+            box-shadow: 0 8px 22px rgba(16, 28, 48, 0.12) !important;
+            overflow: hidden;
+        }
+
+        /* PROFILE IMAGE */
+
+        .bhakti-photo img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 14px !important;
+        }
+
+        /* REMOVE FLOATING NOTE */
+
+        .floating-note {
+            display: none !important;
+        }
+
+        /* REMOVE OLD PHOTO OUTLINES */
+
+        .visual-outline {
+            display: none !important;
+        }
+
+        /* RESPONSIVE SPACING */
+
+        @media (max-width: 768px) {
+
+            .bhakti-hero {
+                padding-top: 30px !important;
+                padding-bottom: 15px !important;
+            }
+
+            .bhakti-explore {
+                padding-top: 20px !important;
+            }
+
+        }
+
+    </style>
+
 </head>
 
 <body class="bhakti-home">
@@ -78,6 +147,7 @@
 
     </header>
 
+
     <!-- ================= MAIN CONTENT ================= -->
 
     <main>
@@ -90,7 +160,6 @@
 
             <div class="bhakti-content">
 
-                <!-- INTRO -->
                 <div class="bhakti-intro">
 
                     <span></span>
@@ -100,17 +169,15 @@
                 </div>
 
                 <!-- MAIN HEADING -->
+
                 <h1>
-
                     Building My Future,<br>
-
                     <span>One Dream</span><br>
-
                     at a Time.
-
                 </h1>
 
                 <!-- NAME -->
+
                 <div class="bhakti-name">
 
                     Hello, I'm <strong>Bhakti S Jumma</strong>
@@ -118,6 +185,7 @@
                 </div>
 
                 <!-- ROLE -->
+
                 <p class="bhakti-role">
 
                     Computer Science Engineering Student
@@ -125,6 +193,7 @@
                 </p>
 
                 <!-- DESCRIPTION -->
+
                 <p class="bhakti-description">
 
                     Curious mind, creative thinking and a passion
@@ -135,6 +204,7 @@
                 </p>
 
                 <!-- BUTTONS -->
+
                 <div class="bhakti-buttons">
 
                     <a href="resume.html" class="bhakti-btn-primary">
@@ -154,31 +224,23 @@
                 </div>
 
                 <!-- SOCIAL LINKS -->
+
                 <div class="bhakti-social">
 
                     <span>FIND ME ON</span>
 
                     <div class="bhakti-social-icons">
 
-                        <!-- GITHUB -->
                         <a href="#" aria-label="GitHub">
-
                             <i class="fa-brands fa-github"></i>
-
                         </a>
 
-                        <!-- LINKEDIN -->
                         <a href="#" aria-label="LinkedIn">
-
                             <i class="fa-brands fa-linkedin-in"></i>
-
                         </a>
 
-                        <!-- INSTAGRAM -->
                         <a href="#" aria-label="Instagram">
-
                             <i class="fa-brands fa-instagram"></i>
-
                         </a>
 
                     </div>
@@ -187,15 +249,13 @@
 
             </div>
 
+
             <!-- ================= PROFILE PHOTO ================= -->
 
             <div class="bhakti-visual">
 
                 <!-- CIRCLE DESIGN -->
                 <div class="visual-circle"></div>
-
-                <!-- OUTLINE DESIGN -->
-                <div class="visual-outline"></div>
 
                 <!-- PROFILE IMAGE -->
                 <div class="bhakti-photo">
@@ -205,39 +265,29 @@
 
                 </div>
 
-                <!-- FLOATING NOTE -->
-                <div class="floating-note">
-
-                    <i class="fa-solid fa-sparkles"></i>
-
-                    <span>Dream. Learn. Grow.</span>
-
-                </div>
-
             </div>
 
         </section>
+
 
         <!-- ================= EXPLORE SECTION ================= -->
 
         <section class="bhakti-explore">
 
-            <!-- SECTION HEADING -->
             <div class="explore-heading">
 
                 <div>
 
                     <h2>
-
                         Explore My <span>World.</span>
-
                     </h2>
 
                 </div>
 
             </div>
 
-            <!-- ================= CARDS ================= -->
+
+            <!-- CARDS -->
 
             <div class="bhakti-cards">
 
@@ -262,10 +312,8 @@
                     <h3>About Me</h3>
 
                     <p>
-
                         Discover my personality, interests,
                         background and personal journey.
-
                     </p>
 
                     <div class="card-link">
@@ -277,6 +325,7 @@
                     </div>
 
                 </a>
+
 
                 <!-- RESUME CARD -->
 
@@ -299,10 +348,8 @@
                     <h3>My Resume</h3>
 
                     <p>
-
                         Explore my educational qualifications,
                         skills, projects and achievements.
-
                     </p>
 
                     <div class="card-link">
@@ -314,6 +361,7 @@
                     </div>
 
                 </a>
+
 
                 <!-- CONTACT CARD -->
 
@@ -336,10 +384,8 @@
                     <h3>Contact Me</h3>
 
                     <p>
-
                         Let's connect, share ideas and
                         create new opportunities together.
-
                     </p>
 
                     <div class="card-link">
@@ -358,6 +404,7 @@
 
     </main>
 
+
     <!-- ================= FOOTER ================= -->
 
     <footer class="bhakti-footer">
@@ -369,17 +416,13 @@
         </div>
 
         <p>
-
             Creating my own story, one step at a time.
-
         </p>
 
         <div class="footer-divider"></div>
 
         <small>
-
             © 2026 Bhakti S Jumma. All Rights Reserved.
-
         </small>
 
     </footer>
