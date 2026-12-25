@@ -1,16 +1,10 @@
 
-/* ==================================================
-   BHAKTI S JUMMA | PERSONAL PORTFOLIO
-   MODERN PREMIUM WEBSITE DESIGN
-   THEME: NAVY, CREAM AND ORANGE
-================================================== */
+/* =========================================
+   BHAKTI S JUMMA - COMMON WEBSITE STYLES
+   NAVY | CREAM | ORANGE
+========================================= */
 
-/* GOOGLE FONTS */
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap');
-
-/* ==================================================
-   1. GLOBAL SETTINGS
-================================================== */
 
 :root {
     --navy: #101c30;
@@ -59,9 +53,7 @@ img {
     display: block;
 }
 
-/* ==================================================
-   2. NAVIGATION BAR
-================================================== */
+/* HEADER AND NAVIGATION */
 
 .header {
     width: 100%;
@@ -75,18 +67,17 @@ img {
 .navbar {
     max-width: 1250px;
     width: 90%;
-    min-height: 88px;
+    min-height: 85px;
     margin: auto;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 25px;
+    gap: 20px;
 }
 
 .brand {
     display: flex;
     align-items: center;
-    gap: 20px;
 }
 
 .logo {
@@ -94,28 +85,10 @@ img {
     font-size: 23px;
     font-weight: 800;
     letter-spacing: 1px;
-    white-space: nowrap;
 }
 
 .logo span {
     color: var(--orange);
-}
-
-.brand-info {
-    padding-left: 18px;
-    border-left: 1px solid rgba(255, 255, 255, 0.25);
-}
-
-.brand-info h3 {
-    color: var(--white);
-    font-size: 15px;
-    font-weight: 700;
-}
-
-.brand-info p {
-    color: #b9c2cf;
-    font-size: 11px;
-    line-height: 1.5;
 }
 
 .nav-links {
@@ -129,25 +102,25 @@ img {
     color: #d9dfe8;
     font-size: 14px;
     font-weight: 600;
-    position: relative;
     padding: 10px 0;
-    transition: var(--transition);
-}
-
-.nav-links a::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 0;
-    height: 2px;
-    background: var(--orange);
+    position: relative;
     transition: var(--transition);
 }
 
 .nav-links a:hover,
 .nav-links a.active {
     color: var(--orange);
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: var(--orange);
+    transition: var(--transition);
 }
 
 .nav-links a:hover::after,
@@ -157,518 +130,14 @@ img {
 
 .menu-btn {
     display: none;
-    color: var(--white);
     background: none;
     border: none;
+    color: white;
     font-size: 28px;
     cursor: pointer;
 }
 
-/* ==================================================
-   3. HOMEPAGE - STANDARD CLASSES
-================================================== */
-
-.hero {
-    max-width: 1250px;
-    width: 90%;
-    min-height: 490px;
-    margin: auto;
-    padding: 40px 0 30px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 65px;
-}
-
-.hero-content {
-    flex: 1;
-    max-width: 650px;
-}
-
-.welcome {
-    display: inline-block;
-    color: #bd713d;
-    font-size: 12px;
-    font-weight: 800;
-    letter-spacing: 3px;
-    margin-bottom: 20px;
-}
-
-.hero-content h1 {
-    color: var(--navy);
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(42px, 5vw, 65px);
-    font-weight: 700;
-    line-height: 1.18;
-    margin-bottom: 22px;
-}
-
-.hero-content h1 span {
-    color: var(--orange);
-}
-
-.hero-description {
-    max-width: 540px;
-    color: #687587;
-    font-size: 16px;
-    line-height: 1.9;
-    margin-bottom: 30px;
-}
-
-.hero-buttons {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-.btn {
-    display: inline-block;
-    padding: 13px 23px;
-    border-radius: 5px;
-    font-size: 14px;
-    font-weight: 700;
-    transition: var(--transition);
-}
-
-.primary-btn {
-    background: var(--navy);
-    color: var(--white);
-    border: 2px solid var(--navy);
-    box-shadow: 0 5px 15px rgba(16, 28, 48, 0.15);
-}
-
-.primary-btn:hover {
-    background: var(--orange);
-    border-color: var(--orange);
-    transform: translateY(-3px);
-}
-
-.secondary-btn {
-    color: var(--navy);
-    background: transparent;
-    border: 2px solid var(--navy);
-}
-
-.secondary-btn:hover {
-    color: var(--white);
-    background: var(--navy);
-    transform: translateY(-3px);
-}
-
-/* PROFILE PHOTO */
-
-.profile-photo {
-    width: 330px;
-    height: 390px;
-    flex-shrink: 0;
-    padding: 8px;
-    background: var(--white);
-    border: 1px solid var(--orange);
-    border-radius: 14px;
-    box-shadow:
-        12px 12px 0 rgba(233, 149, 88, 0.2),
-        0 15px 35px rgba(16, 28, 48, 0.12);
-    transition: var(--transition);
-}
-
-.profile-photo:hover {
-    transform: translateY(-5px);
-}
-
-.profile-photo img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center top;
-    border-radius: 9px;
-}
-
-/* HOMEPAGE HIGHLIGHTS */
-
-.highlights {
-    max-width: 1250px;
-    width: 90%;
-    margin: 0 auto;
-    padding: 25px 0 45px;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
-}
-
-.highlight-card {
-    position: relative;
-    background: var(--white);
-    padding: 27px 23px;
-    border: 1px solid #eee9e1;
-    border-radius: 9px;
-    box-shadow: var(--shadow);
-    transition: var(--transition);
-    overflow: hidden;
-}
-
-.highlight-card::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 0;
-    height: 3px;
-    background: var(--orange);
-    transition: var(--transition);
-}
-
-.highlight-card:hover {
-    transform: translateY(-7px);
-    box-shadow: 0 18px 40px rgba(16, 28, 48, 0.13);
-}
-
-.highlight-card:hover::before {
-    width: 100%;
-}
-
-.card-icon {
-    width: 53px;
-    height: 53px;
-    background: var(--orange-light);
-    color: #bd713d;
-    border-radius: 10px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 25px;
-    margin-bottom: 17px;
-}
-
-.highlight-card h3 {
-    color: var(--navy);
-    font-family: 'Playfair Display', serif;
-    font-size: 21px;
-    margin-bottom: 10px;
-}
-
-.highlight-card p {
-    color: var(--muted);
-    font-size: 13px;
-    line-height: 1.8;
-    margin-bottom: 17px;
-}
-
-.highlight-card a {
-    display: inline-block;
-    color: #bd713d;
-    font-size: 13px;
-    font-weight: 800;
-    transition: var(--transition);
-}
-
-.highlight-card a:hover {
-    color: var(--navy);
-    transform: translateX(4px);
-}
-
-/* ==================================================
-   4. BHAKTI HOMEPAGE CLASSES
-================================================== */
-
-.bhakti-home {
-    min-height: 100vh;
-    background: var(--cream);
-}
-
-.bhakti-header {
-    width: 100%;
-    background: var(--navy);
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.12);
-}
-
-.bhakti-navbar {
-    max-width: 1250px;
-    width: 90%;
-    min-height: 85px;
-    margin: auto;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-}
-
-.bhakti-brand a {
-    color: var(--white);
-    font-size: 25px;
-    font-weight: 800;
-    letter-spacing: 1px;
-}
-
-.bhakti-brand span {
-    color: var(--orange);
-}
-
-.bhakti-links {
-    display: flex;
-    align-items: center;
-    gap: 28px;
-    list-style: none;
-}
-
-.bhakti-links a {
-    color: #d9dfe8;
-    font-size: 14px;
-    font-weight: 600;
-    transition: var(--transition);
-}
-
-.bhakti-links a:hover,
-.bhakti-links a.active {
-    color: var(--orange);
-}
-
-.bhakti-contact {
-    color: var(--white);
-    background: var(--orange);
-    padding: 11px 20px;
-    border-radius: 5px;
-    font-size: 13px;
-    font-weight: 700;
-    transition: var(--transition);
-}
-
-.bhakti-contact:hover {
-    background: var(--white);
-    color: var(--navy);
-}
-
-.bhakti-hero {
-    max-width: 1250px;
-    width: 90%;
-    min-height: 570px;
-    margin: auto;
-    padding: 65px 0;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 55px;
-}
-
-.bhakti-content {
-    flex: 1;
-    max-width: 680px;
-}
-
-.bhakti-intro {
-    color: #bd713d;
-    font-size: 13px;
-    font-weight: 800;
-    letter-spacing: 3px;
-    margin-bottom: 20px;
-}
-
-.bhakti-name {
-    color: var(--navy);
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(45px, 6vw, 72px);
-    line-height: 1.15;
-    margin-bottom: 15px;
-}
-
-.bhakti-name span {
-    color: var(--orange);
-}
-
-.bhakti-role {
-    color: var(--navy-light);
-    font-size: 21px;
-    font-weight: 700;
-    margin-bottom: 20px;
-}
-
-.bhakti-description {
-    max-width: 570px;
-    color: #687587;
-    font-size: 16px;
-    line-height: 1.9;
-    margin-bottom: 30px;
-}
-
-.bhakti-buttons {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-.bhakti-buttons a {
-    display: inline-block;
-    padding: 13px 24px;
-    border-radius: 5px;
-    font-size: 14px;
-    font-weight: 700;
-    transition: var(--transition);
-}
-
-.bhakti-buttons a:first-child {
-    color: var(--white);
-    background: var(--navy);
-    border: 2px solid var(--navy);
-}
-
-.bhakti-buttons a:first-child:hover {
-    background: var(--orange);
-    border-color: var(--orange);
-    transform: translateY(-3px);
-}
-
-.bhakti-buttons a:last-child {
-    color: var(--navy);
-    border: 2px solid var(--navy);
-}
-
-.bhakti-buttons a:last-child:hover {
-    background: var(--navy);
-    color: var(--white);
-    transform: translateY(-3px);
-}
-
-.bhakti-social {
-    margin-top: 35px;
-}
-
-.bhakti-social p {
-    color: var(--navy);
-    font-size: 12px;
-    font-weight: 800;
-    letter-spacing: 2px;
-    margin-bottom: 12px;
-}
-
-.bhakti-social a {
-    color: #bd713d;
-    font-weight: 700;
-    margin-right: 18px;
-    font-size: 14px;
-}
-
-.bhakti-social a:hover {
-    color: var(--navy);
-}
-
-.bhakti-visual {
-    flex-shrink: 0;
-}
-
-.bhakti-photo {
-    width: 340px;
-    height: 420px;
-    padding: 9px;
-    background: var(--white);
-    border: 1px solid var(--orange);
-    border-radius: 14px;
-    box-shadow:
-        12px 12px 0 rgba(233, 149, 88, 0.2),
-        0 15px 35px rgba(16, 28, 48, 0.12);
-    transition: var(--transition);
-}
-
-.bhakti-photo:hover {
-    transform: translateY(-6px);
-}
-
-.bhakti-photo img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center top;
-    border-radius: 9px;
-}
-
-.bhakti-explore {
-    text-align: center;
-    padding: 35px 20px 10px;
-}
-
-.bhakti-explore h2 {
-    color: var(--navy);
-    font-family: 'Playfair Display', serif;
-    font-size: 32px;
-    margin-bottom: 10px;
-}
-
-.bhakti-explore p {
-    color: var(--muted);
-    font-size: 14px;
-}
-
-.bhakti-cards {
-    max-width: 1250px;
-    width: 90%;
-    margin: 30px auto 55px;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 23px;
-}
-
-.bhakti-card {
-    background: var(--white);
-    padding: 30px;
-    border: 1px solid #eee9e1;
-    border-radius: 10px;
-    box-shadow: var(--shadow);
-    transition: var(--transition);
-}
-
-.bhakti-card:hover {
-    transform: translateY(-7px);
-    box-shadow: 0 18px 40px rgba(16, 28, 48, 0.13);
-}
-
-.bhakti-card h3 {
-    color: var(--navy);
-    font-family: 'Playfair Display', serif;
-    font-size: 22px;
-    margin-bottom: 12px;
-}
-
-.bhakti-card p {
-    color: var(--muted);
-    font-size: 14px;
-    line-height: 1.8;
-    margin-bottom: 18px;
-}
-
-.bhakti-card a {
-    color: #bd713d;
-    font-weight: 800;
-    font-size: 14px;
-}
-
-.bhakti-card a:hover {
-    color: var(--navy);
-}
-
-.bhakti-footer {
-    background: var(--navy);
-    color: #c8d0dc;
-    text-align: center;
-    padding: 22px 15px;
-    font-size: 13px;
-}
-
-/* ==================================================
-   5. FOOTER
-================================================== */
-
-footer {
-    background: var(--navy);
-    color: #c8d0dc;
-    text-align: center;
-    padding: 20px 15px;
-    font-size: 13px;
-}
-
-/* ==================================================
-   6. COMMON INNER PAGES
-================================================== */
+/* INNER PAGES */
 
 .inner-page {
     min-height: 70vh;
@@ -676,14 +145,14 @@ footer {
 
 .page-banner {
     background: var(--navy);
-    color: var(--white);
+    color: white;
     text-align: center;
-    padding: 35px 20px;
+    padding: 38px 20px;
 }
 
 .page-banner h1 {
     font-family: 'Playfair Display', serif;
-    font-size: 42px;
+    font-size: 43px;
     margin-bottom: 8px;
 }
 
@@ -699,15 +168,15 @@ footer {
 .page-container {
     max-width: 1050px;
     width: 90%;
-    margin: 25px auto;
+    margin: 30px auto;
 }
 
 .content-card {
-    background: var(--white);
+    background: white;
     padding: 32px;
     margin-bottom: 24px;
     border: 1px solid #eee9e1;
-    border-radius: 8px;
+    border-radius: 10px;
     box-shadow: var(--shadow);
 }
 
@@ -720,9 +189,7 @@ footer {
     padding-bottom: 12px;
 }
 
-/* ==================================================
-   7. ABOUT ME PAGE
-================================================== */
+/* ABOUT PAGE */
 
 .about-page {
     padding: 35px;
@@ -753,7 +220,6 @@ footer {
 
 .about-profile p {
     color: #626b77;
-    line-height: 1.7;
 }
 
 .about-profile .about-role {
@@ -782,7 +248,6 @@ footer {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 18px;
-    margin-top: 10px;
 }
 
 .about-info-item {
@@ -800,19 +265,15 @@ footer {
 
 .about-info-item h3 {
     color: var(--navy);
-    font-size: 17px;
     margin-bottom: 9px;
 }
 
 .about-info-item p {
     color: #626b77;
     font-size: 14px;
-    line-height: 1.7;
 }
 
-/* ==================================================
-   8. RESUME PAGE
-================================================== */
+/* RESUME PAGE */
 
 .profile-details {
     display: grid;
@@ -846,7 +307,7 @@ footer {
 
 .resume-table th {
     background: var(--navy);
-    color: var(--white);
+    color: white;
 }
 
 .resume-table tr:nth-child(even) {
@@ -872,7 +333,7 @@ footer {
 
 .skill-tags span:hover {
     background: var(--navy);
-    color: var(--white);
+    color: white;
 }
 
 .project-item {
@@ -904,14 +365,11 @@ footer {
     font-size: 14px;
 }
 
-/* ==================================================
-   9. BIO-DATA PAGE
-================================================== */
+/* BIO-DATA PAGE */
 
 .biodata-details {
     display: flex;
     flex-direction: column;
-    gap: 0;
 }
 
 .detail-row {
@@ -987,9 +445,7 @@ footer {
     font-size: 23px;
 }
 
-/* ==================================================
-   10. CONTACT PAGE
-================================================== */
+/* CONTACT PAGE */
 
 .contact-container {
     max-width: 1100px;
@@ -1003,7 +459,7 @@ footer {
 
 .contact-info,
 .contact-form-section {
-    background: var(--white);
+    background: white;
     padding: 32px;
     border: 1px solid #eee9e1;
     border-radius: 10px;
@@ -1034,10 +490,6 @@ footer {
     font-size: 14px;
 }
 
-.contact-detail:last-child {
-    border-bottom: none;
-}
-
 .contact-detail > span {
     width: 43px;
     height: 43px;
@@ -1063,10 +515,6 @@ footer {
     overflow-wrap: anywhere;
 }
 
-.contact-detail:hover h3 {
-    color: #bd713d;
-}
-
 .contact-form-section form {
     display: flex;
     flex-direction: column;
@@ -1077,7 +525,6 @@ footer {
     color: var(--navy);
     font-size: 13px;
     font-weight: 700;
-    margin-top: 5px;
 }
 
 .contact-form-section input,
@@ -1106,7 +553,7 @@ footer {
 
 .send-btn {
     background: var(--navy);
-    color: var(--white);
+    color: white;
     border: none;
     padding: 14px 25px;
     border-radius: 5px;
@@ -1114,7 +561,6 @@ footer {
     font-weight: 700;
     cursor: pointer;
     transition: var(--transition);
-    margin-top: 8px;
 }
 
 .send-btn:hover {
@@ -1128,75 +574,42 @@ footer {
     font-size: 14px;
 }
 
-/* ==================================================
-   11. TABLET RESPONSIVE DESIGN
-================================================== */
+/* FOOTER */
+
+footer {
+    background: var(--navy);
+    color: #c8d0dc;
+    text-align: center;
+    padding: 22px 15px;
+    font-size: 13px;
+}
+
+/* TABLET */
 
 @media (max-width: 1050px) {
-
-    .navbar,
-    .bhakti-navbar {
+    .navbar {
         gap: 15px;
     }
 
-    .nav-links,
-    .bhakti-links {
-        gap: 16px;
-    }
-
-    .highlights {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .hero {
-        gap: 30px;
-    }
-
-    .profile-photo {
-        width: 285px;
-        height: 350px;
-    }
-
-    .hero-content h1 {
-        font-size: 46px;
-    }
-
-    .bhakti-hero {
-        gap: 30px;
-    }
-
-    .bhakti-photo {
-        width: 290px;
-        height: 360px;
-    }
-
-    .bhakti-cards {
+    .nav-links {
         gap: 15px;
     }
 }
 
-/* ==================================================
-   12. MOBILE RESPONSIVE DESIGN
-================================================== */
+/* MOBILE */
 
 @media (max-width: 700px) {
 
-    .navbar,
-    .bhakti-navbar {
+    .navbar {
         min-height: 80px;
         position: relative;
-    }
-
-    .logo {
-        font-size: 19px;
     }
 
     .menu-btn {
         display: block;
     }
 
-    .nav-links,
-    .bhakti-links {
+    .nav-links {
         display: none;
         position: absolute;
         top: 100%;
@@ -1207,21 +620,17 @@ footer {
         align-items: flex-start;
         gap: 0;
         padding: 10px 25px 20px;
-        box-shadow: 0 10px 15px rgba(0, 0, 0, 0.15);
     }
 
-    .nav-links.show,
-    .bhakti-links.show {
+    .nav-links.show {
         display: flex;
     }
 
-    .nav-links li,
-    .bhakti-links li {
+    .nav-links li {
         width: 100%;
     }
 
-    .nav-links a,
-    .bhakti-links a {
+    .nav-links a {
         display: block;
         width: 100%;
         padding: 12px 0;
@@ -1230,97 +639,6 @@ footer {
     .nav-links a::after {
         display: none;
     }
-
-    .bhakti-contact {
-        display: none;
-    }
-
-    .hero {
-        min-height: auto;
-        flex-direction: column-reverse;
-        text-align: center;
-        padding: 35px 0 20px;
-        gap: 30px;
-    }
-
-    .hero-content {
-        max-width: 100%;
-    }
-
-    .hero-content h1 {
-        font-size: 40px;
-    }
-
-    .hero-description {
-        margin-left: auto;
-        margin-right: auto;
-        font-size: 14px;
-    }
-
-    .hero-buttons {
-        justify-content: center;
-    }
-
-    .profile-photo {
-        width: 260px;
-        height: 320px;
-    }
-
-    .highlights {
-        grid-template-columns: 1fr;
-        padding: 15px 0 35px;
-    }
-
-    /* BHAKTI HOMEPAGE MOBILE */
-
-    .bhakti-hero {
-        min-height: auto;
-        flex-direction: column-reverse;
-        text-align: center;
-        padding: 40px 0;
-        gap: 30px;
-    }
-
-    .bhakti-content {
-        max-width: 100%;
-    }
-
-    .bhakti-name {
-        font-size: 43px;
-    }
-
-    .bhakti-role {
-        font-size: 18px;
-    }
-
-    .bhakti-description {
-        font-size: 14px;
-        margin-left: auto;
-        margin-right: auto;
-    }
-
-    .bhakti-buttons {
-        justify-content: center;
-    }
-
-    .bhakti-social {
-        text-align: center;
-    }
-
-    .bhakti-photo {
-        width: 255px;
-        height: 315px;
-    }
-
-    .bhakti-cards {
-        grid-template-columns: 1fr;
-    }
-
-    .bhakti-explore h2 {
-        font-size: 27px;
-    }
-
-    /* INNER PAGES */
 
     .content-card {
         padding: 23px;
@@ -1342,7 +660,6 @@ footer {
 
     .contact-container {
         grid-template-columns: 1fr;
-        margin: 25px auto;
     }
 
     .page-banner h1 {
@@ -1363,51 +680,7 @@ footer {
     }
 }
 
-/* ==================================================
-   13. SMALL MOBILE SCREENS
-================================================== */
-
 @media (max-width: 400px) {
-
-    .brand-info {
-        display: none;
-    }
-
-    .hero-content h1 {
-        font-size: 34px;
-    }
-
-    .hero-description {
-        font-size: 14px;
-    }
-
-    .profile-photo {
-        width: 235px;
-        height: 290px;
-    }
-
-    .btn {
-        width: 100%;
-        text-align: center;
-    }
-
-    .bhakti-name {
-        font-size: 35px;
-    }
-
-    .bhakti-role {
-        font-size: 16px;
-    }
-
-    .bhakti-photo {
-        width: 225px;
-        height: 280px;
-    }
-
-    .bhakti-buttons a {
-        width: 100%;
-        text-align: center;
-    }
 
     .detail-row {
         grid-template-columns: 1fr;
