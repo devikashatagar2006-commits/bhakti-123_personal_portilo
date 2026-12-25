@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -9,49 +8,71 @@
     <title>Bhakti S Jumma | Personal Portfolio</title>
 
     <!-- CSS FILES -->
-    <link rel="stylesheet" href="./style.css">
-    <link rel="stylesheet" href="./home.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
 
     <!-- GOOGLE FONTS -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- FONT AWESOME -->
     <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
 </head>
 
 <body class="bhakti-home">
 
-    <!-- HEADER -->
+    <!-- ================= NAVIGATION ================= -->
+
     <header class="bhakti-header">
 
         <nav class="bhakti-navbar">
 
+            <!-- BRAND -->
             <div class="bhakti-brand">
 
-                <div class="brand-details">
-                    <span>Bhakti S Jumma</span>
-                    <small>Personal Portfolio</small>
-                </div>
+                <h3>Bhakti S Jumma</h3>
+
+                
+                <small>Computer Science Engineering</small>
+<p>AGMRCET, Varur, Hubli</p>
 
             </div>
 
-            <div class="bhakti-links">
 
-                <a href="./index.html" class="active">Home</a>
-                <a href="./about.html">About Me</a>
-                <a href="./resume.html">Resume</a>
-                <a href="./biodata.html">Bio-data</a>
-                <a href="./contact.html">Contact</a>
+            <!-- NAVIGATION LINKS -->
+            <ul class="bhakti-links">
 
-            </div>
+                <li>
+                    <a href="index.html" class="active">Home</a>
+                </li>
 
-            <a href="./contact.html" class="bhakti-contact">
+                <li>
+                    <a href="about.html">About Me</a>
+                </li>
+
+                <li>
+                    <a href="resume.html">Resume</a>
+                </li>
+
+                <li>
+                    <a href="biodata.html">Bio-data</a>
+                </li>
+
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+
+            </ul>
+
+
+            <!-- CONTACT BUTTON -->
+            <a href="contact.html" class="bhakti-contact">
+
                 Let's Connect
-                <i class="fas fa-arrow-right"></i>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
             </a>
 
         </nav>
@@ -59,71 +80,124 @@
     </header>
 
 
-    <!-- MAIN CONTENT -->
+    <!-- ================= MAIN CONTENT ================= -->
+
     <main>
 
-        <!-- HERO SECTION -->
+
+        <!-- ================= HERO SECTION ================= -->
+
         <section class="bhakti-hero">
 
             <!-- LEFT CONTENT -->
+
             <div class="bhakti-content">
 
-                <!-- WELCOME TEXT -->
+
+                <!-- INTRO -->
                 <div class="bhakti-intro">
-                    <p>WELCOME TO MY PORTFOLIO</p>
+
+                    <span></span>
+
+                    WELCOME TO MY PERSONAL SPACE
+
                 </div>
 
+
                 <!-- MAIN HEADING -->
-                <h1 class="home-heading">
-                    Hello, I'm
-                    <span class="bhakti-name">Bhakti S Jumma</span>
+                <h1>
+
+                    Building My Future,<br>
+
+                    <span>One Dream</span><br>
+
+                    at a Time.
+
                 </h1>
 
+
+                <!-- NAME -->
+                <div class="bhakti-name">
+
+                    Hello, I'm <strong>Bhakti S Jumma</strong>
+
+                </div>
+
+
                 <!-- ROLE -->
-                <h2 class="bhakti-role">
+                <p class="bhakti-role">
+
                     Computer Science Engineering Student
-                </h2>
+
+                </p>
+
 
                 <!-- DESCRIPTION -->
                 <p class="bhakti-description">
-                    Curious mind, creative thinking and a passion for technology.
-                    I believe every new challenge is an opportunity to learn,
-                    grow and create something meaningful.
+
+                    Curious mind, creative thinking and a passion
+                    for technology. I believe every new challenge
+                    is an opportunity to learn, grow and create
+                    something meaningful.
+
                 </p>
+
 
                 <!-- BUTTONS -->
                 <div class="bhakti-buttons">
 
-                    <a href="./resume.html" class="primary-btn">
+
+                    <a href="resume.html" class="bhakti-btn-primary">
+
                         Explore My Resume
-                        <i class="fas fa-arrow-right"></i>
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
                     </a>
 
-                    <a href="./contact.html" class="secondary-btn">
+
+                    <a href="contact.html" class="bhakti-btn-secondary">
+
                         Get In Touch
+
                     </a>
+
 
                 </div>
+
 
                 <!-- SOCIAL LINKS -->
                 <div class="bhakti-social">
 
-                    <p>FIND ME ON</p>
+                    <span>FIND ME ON</span>
+
 
                     <div class="bhakti-social-icons">
 
-                        <a href="#" aria-label="LinkedIn">
-                            <i class="fab fa-linkedin-in"></i>
-                        </a>
 
+                        <!-- GITHUB -->
                         <a href="#" aria-label="GitHub">
-                            <i class="fab fa-github"></i>
+
+                            <i class="fa-brands fa-github"></i>
+
                         </a>
 
-                        <a href="mailto:bhaktijumma@gmail.com"
-                           aria-label="Email">
-                            <i class="fas fa-envelope"></i>
+
+                        <!-- LINKEDIN -->
+                        <a href="#" aria-label="LinkedIn">
+
+                            <i class="fa-brands fa-linkedin-in"></i>
+
                         </a>
+
+
+                        <!-- INSTAGRAM -->
+                        <a href="#" aria-label="Instagram">
+
+                            <i class="fa-brands fa-instagram"></i>
+
+                        </a>
+
 
                     </div>
 
@@ -132,124 +206,247 @@
             </div>
 
 
-            <!-- RIGHT PROFILE IMAGE -->
+
+            <!-- ================= PROFILE PHOTO ================= -->
+
             <div class="bhakti-visual">
 
+
+                <!-- CIRCLE DESIGN -->
                 <div class="visual-circle"></div>
 
+
+                <!-- OUTLINE DESIGN -->
                 <div class="visual-outline"></div>
 
-                <img
-                    src="./Bhakti.jpg"
-                    alt="Bhakti S Jumma"
-                    class="bhakti-photo">
+
+                <!-- PROFILE IMAGE -->
+                <div class="bhakti-photo">
+
+                    <img src="./assets/Bhakti.jpg"
+                         alt="Bhakti S Jumma">
+
+                </div>
+
+
+                <!-- FLOATING NOTE -->
+                <div class="floating-note">
+
+                    <i class="fa-solid fa-sparkles"></i>
+
+                    <span>Dream. Learn. Grow.</span>
+
+                </div>
+
 
             </div>
 
         </section>
 
 
-        <!-- EXPLORE PROFILE SECTION -->
+
+        <!-- ================= EXPLORE SECTION ================= -->
+
         <section class="bhakti-explore">
 
-            <h2 class="explore-heading">
-                Explore My Profile
-            </h2>
+
+            <!-- SECTION HEADING -->
+            <div class="explore-heading">
+
+                <div>
+
+                    <h2>
+
+                        Explore My <span>World.</span>
+
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================= CARDS ================= -->
 
             <div class="bhakti-cards">
 
-                <!-- ABOUT CARD -->
-                <div class="bhakti-card">
+
+
+                <!-- ABOUT ME CARD -->
+
+                <a href="about.html" class="bhakti-card">
+
+
+                    <div class="card-heading">
+
+                        <span>01 / ABOUT</span>
+
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                    </div>
+
 
                     <div class="card-icon">
-                        <i class="fas fa-user"></i>
+
+                        <i class="fa-regular fa-user"></i>
+
                     </div>
+
 
                     <h3>About Me</h3>
 
-                    <a href="./about.html" class="card-link">
-                        Know More
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
 
-                </div>
+                    <p>
+
+                        Discover my personality, interests,
+                        background and personal journey.
+
+                    </p>
+
+
+                    <div class="card-link">
+
+                        Discover More
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </div>
+
+
+                </a>
+
 
 
                 <!-- RESUME CARD -->
-                <div class="bhakti-card">
 
-                    <div class="card-icon">
-                        <i class="fas fa-file-alt"></i>
+                <a href="resume.html" class="bhakti-card">
+
+
+                    <div class="card-heading">
+
+                        <span>02 / CAREER</span>
+
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
                     </div>
 
-                    <h3>Resume</h3>
 
-                    <a href="./resume.html" class="card-link">
+                    <div class="card-icon">
+
+                        <i class="fa-solid fa-graduation-cap"></i>
+
+                    </div>
+
+
+                    <h3>My Resume</h3>
+
+
+                    <p>
+
+                        Explore my educational qualifications,
+                        skills, projects and achievements.
+
+                    </p>
+
+
+                    <div class="card-link">
+
                         View Resume
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
 
-                </div>
+                        <i class="fa-solid fa-arrow-right"></i>
 
-
-                <!-- BIO-DATA CARD -->
-                <div class="bhakti-card">
-
-                    <div class="card-icon">
-                        <i class="fas fa-id-card"></i>
                     </div>
 
-                    <h3>Bio-data</h3>
 
-                    <a href="./biodata.html" class="card-link">
-                        View Details
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
+                </a>
 
-                </div>
 
 
                 <!-- CONTACT CARD -->
-                <div class="bhakti-card">
 
-                    <div class="card-icon">
-                        <i class="fas fa-envelope"></i>
+                <a href="contact.html" class="bhakti-card">
+
+
+                    <div class="card-heading">
+
+                        <span>03 / CONNECT</span>
+
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
                     </div>
 
-                    <h3>Contact</h3>
 
-                    <a href="./contact.html" class="card-link">
-                        Contact Me
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
+                    <div class="card-icon">
 
-                </div>
+                        <i class="fa-regular fa-envelope"></i>
+
+                    </div>
+
+
+                    <h3>Contact Me</h3>
+
+
+                    <p>
+
+                        Let's connect, share ideas and
+                        create new opportunities together.
+
+                    </p>
+
+
+                    <div class="card-link">
+
+                        Let's Connect
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </div>
+
+
+                </a>
+
 
             </div>
 
         </section>
+
 
     </main>
 
 
-    <!-- FOOTER -->
+
+    <!-- ================= FOOTER ================= -->
+
     <footer class="bhakti-footer">
 
-        <p class="footer-name">
-            Bhakti S Jumma
+
+        <div class="footer-name">
+
+            BHAKTI<span>.</span>
+
+        </div>
+
+
+        <p>
+
+            Creating my own story, one step at a time.
+
         </p>
+
 
         <div class="footer-divider"></div>
 
-        <p>
-            © 2026 Bhakti S Jumma. All Rights Reserved.
-        </p>
 
-        <p>
-            Computer Science Engineering Student
-        </p>
+        <small>
+
+            © 2026 Bhakti S Jumma. All Rights Reserved.
+
+        </small>
+
 
     </footer>
+
 
 </body>
 
