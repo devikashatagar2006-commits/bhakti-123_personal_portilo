@@ -1,270 +1,244 @@
 
-/* ==========================================
-   BHAKTI S JUMMA - PERSONAL PORTFOLIO
-   ROYAL PLUM & CHAMPAGNE THEME
-========================================== */
+/* =========================================
+   BHAKTI S JUMMA - HOMEPAGE DESIGN
+   PREMIUM NAVY, CREAM AND ORANGE THEME
+========================================= */
+
+/* HOMEPAGE BACKGROUND */
 
 .bhakti-home {
-    --plum: #493047;
-    --deep-plum: #302033;
-    --rose: #B77B86;
-    --champagne: #D9B98F;
-    --ivory: #FAF8F4;
-    --white: #FFFFFF;
-    --muted: #817783;
-    --light-rose: #F1E5E6;
-
-    margin: 0;
-    background: var(--ivory);
-    color: var(--deep-plum);
-    font-family: 'DM Sans', sans-serif;
-    line-height: 1.7;
+    background: #f8f5ef;
+    color: #354052;
+    min-height: 100vh;
 }
 
-.bhakti-home *,
-.bhakti-home *::before,
-.bhakti-home *::after {
-    box-sizing: border-box;
-}
-
-.bhakti-home a {
-    text-decoration: none;
-}
-
-
-/* NAVIGATION */
+/* HEADER */
 
 .bhakti-header {
-    background: var(--deep-plum);
-    position: relative;
-    z-index: 10;
+    width: 100%;
+    background: #101c30;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.12);
 }
 
 .bhakti-navbar {
+    max-width: 1300px;
     width: 90%;
-    max-width: 1350px;
-    min-height: 88px;
+    min-height: 90px;
     margin: auto;
     display: flex;
     align-items: center;
-    gap: 18px;
+    justify-content: space-between;
+    gap: 25px;
 }
 
-.bhakti-logo {
-    font-family: 'Playfair Display', serif;
-    color: white;
-    font-size: 43px;
-    font-weight: 800;
-    padding-right: 18px;
-}
-
-.bhakti-logo span {
-    color: var(--champagne);
-}
+/* BRAND */
 
 .bhakti-brand {
-    border-left: 1px solid rgba(255,255,255,0.25);
-    padding-left: 17px;
-    min-width: 205px;
-}
-
-.bhakti-brand h3 {
-    color: white;
-    font-size: 14px;
-    margin: 0;
-}
-
-.bhakti-brand p {
-    color: #E6D9E2;
-    font-size: 11px;
-    margin: 1px 0;
-}
-
-.bhakti-brand small {
-    color: #BFAEBF;
-    font-size: 10px;
-}
-
-.bhakti-links {
-    list-style: none;
     display: flex;
     align-items: center;
-    gap: 27px;
-    margin-left: auto;
-    padding: 0;
+    gap: 15px;
+}
+
+.bhakti-brand > a {
+    color: white;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.bhakti-brand > a span {
+    color: #e99558;
+}
+
+.brand-details {
+    border-left: 1px solid rgba(255,255,255,0.25);
+    padding-left: 15px;
+}
+
+.brand-details h3 {
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.brand-details p,
+.brand-details small {
+    color: #b9c2cf;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+/* NAVIGATION */
+
+.bhakti-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    list-style: none;
 }
 
 .bhakti-links a {
-    color: #E9E1E9;
-    font-size: 13px;
+    color: #d9dfe8;
+    font-size: 14px;
     font-weight: 600;
-    transition: 0.3s;
-    position: relative;
+    transition: all 0.3s ease;
 }
 
 .bhakti-links a:hover,
 .bhakti-links a.active {
-    color: var(--champagne);
-}
-
-.bhakti-links a::after {
-    content: "";
-    width: 0;
-    height: 2px;
-    position: absolute;
-    bottom: -8px;
-    left: 0;
-    background: var(--champagne);
-    transition: 0.3s;
-}
-
-.bhakti-links a:hover::after,
-.bhakti-links a.active::after {
-    width: 100%;
+    color: #e99558;
 }
 
 .bhakti-contact {
-    background: var(--champagne);
-    color: var(--deep-plum);
-    padding: 11px 16px;
-    border-radius: 4px;
-    font-size: 12px;
+    background: #e99558;
+    color: white;
+    padding: 12px 19px;
+    border-radius: 5px;
+    font-size: 13px;
     font-weight: 700;
     white-space: nowrap;
-    transition: 0.3s;
+    transition: all 0.3s ease;
 }
 
 .bhakti-contact:hover {
     background: white;
+    color: #101c30;
+    transform: translateY(-3px);
 }
-
-.bhakti-contact i {
-    margin-left: 6px;
-}
-
 
 /* HERO SECTION */
 
 .bhakti-hero {
-    max-width: 1350px;
-    width: 88%;
+    max-width: 1250px;
+    width: 90%;
     min-height: 590px;
     margin: auto;
-    padding: 65px 0 70px;
-    display: grid;
-    grid-template-columns: 1.1fr 0.9fr;
+    padding: 65px 0;
+    display: flex;
     align-items: center;
-    gap: 60px;
+    justify-content: space-between;
+    gap: 55px;
 }
-
-
-/* LEFT CONTENT */
 
 .bhakti-content {
-    max-width: 650px;
+    flex: 1;
+    max-width: 670px;
 }
+
+/* INTRO TEXT */
 
 .bhakti-intro {
     display: flex;
     align-items: center;
     gap: 12px;
-    color: var(--rose);
-    font-size: 11px;
+    color: #bd713d;
+    font-size: 12px;
     font-weight: 800;
-    letter-spacing: 2.5px;
-    margin-bottom: 25px;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
 }
 
 .bhakti-intro span {
-    width: 34px;
+    display: inline-block;
+    width: 35px;
     height: 2px;
-    background: var(--champagne);
+    background: #e99558;
 }
 
-.bhakti-content h1 {
+/* MAIN HEADING */
+
+.home-heading {
+    color: #101c30;
     font-family: 'Playfair Display', serif;
-    color: var(--deep-plum);
-    font-size: clamp(48px, 5.3vw, 74px);
-    line-height: 1.12;
+    font-size: clamp(44px, 5.2vw, 68px);
     font-weight: 700;
-    letter-spacing: -2px;
-    margin: 0 0 25px;
+    line-height: 1.16;
+    margin-bottom: 25px;
 }
 
-.bhakti-content h1 span {
-    color: var(--rose);
-    font-style: italic;
+.home-heading span {
+    color: #e99558;
 }
+
+/* NAME */
 
 .bhakti-name {
-    font-size: 20px;
-    color: var(--deep-plum);
-    margin-bottom: 3px;
+    color: #354052;
+    font-size: 23px;
+    margin-bottom: 8px;
 }
 
 .bhakti-name strong {
-    color: var(--plum);
+    color: #101c30;
+    font-weight: 800;
 }
+
+/* ROLE */
 
 .bhakti-role {
-    color: var(--rose);
-    font-size: 14px;
+    color: #bd713d;
+    font-size: 17px;
     font-weight: 700;
-    margin: 0 0 15px;
+    margin-bottom: 18px;
 }
+
+/* DESCRIPTION */
 
 .bhakti-description {
-    max-width: 520px;
-    color: var(--muted);
-    font-size: 14px;
-    line-height: 2;
+    max-width: 570px;
+    color: #687587;
+    font-size: 15px;
+    line-height: 1.9;
     margin-bottom: 28px;
 }
-
 
 /* BUTTONS */
 
 .bhakti-buttons {
     display: flex;
-    gap: 15px;
     flex-wrap: wrap;
+    gap: 15px;
+}
+
+.bhakti-btn-primary,
+.bhakti-btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 23px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: all 0.3s ease;
 }
 
 .bhakti-btn-primary {
-    background: var(--plum);
+    background: #101c30;
     color: white;
-    padding: 14px 22px;
-    border-radius: 5px;
-    font-size: 13px;
-    font-weight: 700;
-    transition: 0.3s;
-    box-shadow: 0 7px 18px rgba(73,48,71,0.16);
-}
-
-.bhakti-btn-primary i {
-    margin-left: 10px;
+    border: 2px solid #101c30;
 }
 
 .bhakti-btn-primary:hover {
-    background: var(--rose);
+    background: #e99558;
+    border-color: #e99558;
     transform: translateY(-3px);
 }
 
 .bhakti-btn-secondary {
-    color: var(--plum);
-    border: 1px solid var(--plum);
-    padding: 13px 22px;
-    border-radius: 5px;
-    font-size: 13px;
-    font-weight: 700;
-    transition: 0.3s;
+    background: transparent;
+    color: #101c30;
+    border: 2px solid #101c30;
 }
 
 .bhakti-btn-secondary:hover {
-    background: var(--plum);
+    background: #101c30;
     color: white;
+    transform: translateY(-3px);
 }
-
 
 /* SOCIAL LINKS */
 
@@ -273,505 +247,464 @@
 }
 
 .bhakti-social > span {
-    color: var(--muted);
-    font-size: 10px;
+    display: block;
+    color: #101c30;
+    font-size: 11px;
     font-weight: 800;
     letter-spacing: 2px;
+    margin-bottom: 14px;
 }
 
 .bhakti-social-icons {
     display: flex;
-    gap: 12px;
-    margin-top: 12px;
+    align-items: center;
+    gap: 13px;
 }
 
 .bhakti-social-icons a {
-    width: 37px;
-    height: 37px;
+    width: 40px;
+    height: 40px;
     display: flex;
-    justify-content: center;
     align-items: center;
-    border: 1px solid #DDD0D9;
+    justify-content: center;
+    background: white;
+    color: #101c30;
+    border: 1px solid #e8e3da;
     border-radius: 50%;
-    color: var(--plum);
-    transition: 0.3s;
+    font-size: 17px;
+    transition: all 0.3s ease;
 }
 
 .bhakti-social-icons a:hover {
+    background: #e99558;
     color: white;
-    background: var(--plum);
+    border-color: #e99558;
     transform: translateY(-4px);
 }
 
-
-/* PROFILE PHOTO AREA */
+/* PROFILE IMAGE AREA */
 
 .bhakti-visual {
-    width: 100%;
-    max-width: 470px;
-    height: 470px;
+    width: 390px;
+    height: 460px;
+    flex-shrink: 0;
     position: relative;
-    margin: auto;
     display: flex;
-    justify-content: center;
     align-items: center;
-}
-
-.visual-circle {
-    position: absolute;
-    width: 355px;
-    height: 355px;
-    background: var(--light-rose);
-    border-radius: 50%;
-    top: 35px;
-    right: 5px;
-}
-
-.visual-outline {
-    position: absolute;
-    width: 370px;
-    height: 370px;
-    border: 1px solid var(--champagne);
-    border-radius: 50%;
-    top: 23px;
-    right: -3px;
+    justify-content: center;
 }
 
 .bhakti-photo {
+    width: 320px;
+    height: 395px;
+    padding: 9px;
     position: relative;
     z-index: 2;
-    width: 290px;
-    height: 385px;
     background: white;
-    padding: 8px;
-    border: 1px solid var(--champagne);
-    border-radius: 145px 145px 12px 12px;
-    box-shadow: 0 18px 45px rgba(73,48,71,0.14);
-    overflow: hidden;
-    margin-top: -10px;
+    border: 1px solid #e99558;
+    border-radius: 14px;
+    box-shadow:
+        12px 12px 0 rgba(233,149,88,0.2),
+        0 15px 35px rgba(16,28,48,0.12);
+    transition: all 0.3s ease;
+}
+
+.bhakti-photo:hover {
+    transform: translateY(-7px);
 }
 
 .bhakti-photo img {
-    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: center top;
-    border-radius: 140px 140px 8px 8px;
+    border-radius: 9px;
 }
 
-.photo-label {
+/* DECORATIVE CIRCLE */
+
+.visual-circle {
     position: absolute;
-    z-index: 3;
-    bottom: 12px;
-    left: 0;
-    width: 95%;
-    display: flex;
-    align-items: center;
-    gap: 13px;
-    padding: 15px;
-    background: var(--deep-plum);
-    color: white;
-    box-shadow: 0 10px 25px rgba(48,32,51,0.2);
+    width: 330px;
+    height: 330px;
+    border-radius: 50%;
+    background: #fff0e4;
+    top: 40px;
+    right: -10px;
+    z-index: 0;
 }
 
-.photo-label > span {
-    color: var(--champagne);
-    font-size: 13px;
-    border-right: 1px solid #79657A;
-    padding-right: 13px;
+.visual-outline {
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    border: 2px dashed #e99558;
+    border-radius: 50%;
+    bottom: 20px;
+    left: -5px;
+    z-index: 0;
 }
 
-.photo-label small {
-    color: #D1C3D1;
-    font-size: 8px;
-    letter-spacing: 1px;
-}
-
-.photo-label h3 {
-    font-family: 'Playfair Display', serif;
-    font-size: 17px;
-    margin: 2px 0 0;
-}
-
-.photo-label > i {
-    color: var(--champagne);
-    margin-left: auto;
-}
+/* FLOATING NOTE */
 
 .floating-note {
     position: absolute;
-    z-index: 4;
-    right: -5px;
-    top: 65px;
+    z-index: 3;
+    bottom: 25px;
+    left: -5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 19px;
     background: white;
-    padding: 12px 15px;
-    border-radius: 5px;
-    box-shadow: 0 8px 25px rgba(73,48,71,0.1);
-    color: var(--plum);
-    font-size: 11px;
+    color: #101c30;
+    border-radius: 8px;
+    box-shadow: 0 8px 25px rgba(16,28,48,0.12);
+    font-size: 13px;
     font-weight: 700;
 }
 
 .floating-note i {
-    color: var(--rose);
-    margin-right: 7px;
+    color: #e99558;
+    font-size: 17px;
 }
-
-.decorative-letter {
-    position: absolute;
-    left: -10px;
-    top: 5px;
-    font-family: 'Playfair Display', serif;
-    font-size: 100px;
-    color: rgba(183,123,134,0.12);
-    font-weight: 800;
-    z-index: 1;
-}
-
 
 /* EXPLORE SECTION */
 
 .bhakti-explore {
-    width: 88%;
-    max-width: 1200px;
-    margin: auto;
-    padding: 40px 0 80px;
+    padding: 55px 5% 65px;
+    background: white;
 }
 
 .explore-heading {
-    display: flex;
-    align-items: end;
-    justify-content: space-between;
-    gap: 25px;
-    margin-bottom: 30px;
-}
-
-.explore-label {
-    color: var(--rose);
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 2px;
+    text-align: center;
+    margin-bottom: 35px;
 }
 
 .explore-heading h2 {
+    color: #101c30;
     font-family: 'Playfair Display', serif;
-    color: var(--deep-plum);
-    font-size: 36px;
-    margin: 7px 0 0;
+    font-size: 38px;
+    margin-bottom: 10px;
 }
 
 .explore-heading h2 span {
-    color: var(--rose);
-    font-style: italic;
+    color: #e99558;
 }
 
-.explore-heading > p {
-    max-width: 370px;
-    color: var(--muted);
-    font-size: 13px;
-    line-height: 1.9;
+.explore-heading p {
+    color: #78818d;
+    font-size: 14px;
 }
-
 
 /* CARDS */
 
 .bhakti-cards {
+    max-width: 1250px;
+    width: 100%;
+    margin: auto;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
+    gap: 23px;
 }
 
 .bhakti-card {
-    min-height: 260px;
-    padding: 25px;
-    background: white;
-    border: 1px solid #EAE1E5;
-    border-radius: 8px;
-    display: flex;
-    flex-direction: column;
-    transition: 0.3s;
+    display: block;
+    position: relative;
+    background: #f8f5ef;
+    padding: 28px;
+    border: 1px solid #e8e3da;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    overflow: hidden;
 }
 
 .bhakti-card:hover {
     transform: translateY(-8px);
-    border-color: var(--rose);
-    box-shadow: 0 15px 35px rgba(73,48,71,0.09);
+    background: white;
+    box-shadow: 0 18px 40px rgba(16,28,48,0.12);
+    border-color: #e99558;
 }
 
 .card-heading {
     display: flex;
     justify-content: space-between;
     align-items: center;
-}
-
-.card-heading span {
-    color: #A49AA3;
-    font-size: 10px;
+    color: #bd713d;
+    font-size: 11px;
     font-weight: 800;
-    letter-spacing: 1.5px;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
 }
 
 .card-heading i {
-    color: var(--rose);
-    font-size: 14px;
+    font-size: 15px;
 }
 
 .card-icon {
-    width: 48px;
-    height: 48px;
-    background: var(--light-rose);
-    color: var(--plum);
-    border-radius: 8px;
+    width: 55px;
+    height: 55px;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 20px;
-    margin: 22px 0 15px;
+    background: #fff0e4;
+    color: #bd713d;
+    border-radius: 10px;
+    font-size: 23px;
+    margin-bottom: 18px;
 }
 
 .bhakti-card h3 {
+    color: #101c30;
     font-family: 'Playfair Display', serif;
-    color: var(--deep-plum);
     font-size: 23px;
-    margin: 0 0 8px;
+    margin-bottom: 10px;
 }
 
 .bhakti-card p {
-    color: var(--muted);
-    font-size: 12px;
-    line-height: 1.9;
-    margin: 0 0 20px;
+    color: #78818d;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 20px;
 }
 
 .card-link {
-    margin-top: auto;
-    color: var(--rose);
-    font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #bd713d;
+    font-size: 13px;
     font-weight: 800;
+    transition: all 0.3s ease;
 }
 
-.card-link i {
-    margin-left: 7px;
-    transition: 0.3s;
+.bhakti-card:hover .card-link {
+    color: #101c30;
+    gap: 15px;
 }
-
-.bhakti-card:hover .card-link i {
-    transform: translateX(5px);
-}
-
-
-/* HIGHLIGHT CARD */
-
-.bhakti-card.card-highlight {
-    background: var(--plum);
-    border-color: var(--plum);
-}
-
-.card-highlight .card-heading span {
-    color: #D6C8D6;
-}
-
-.card-highlight .card-heading i {
-    color: var(--champagne);
-}
-
-.card-highlight .card-icon {
-    background: rgba(255,255,255,0.13);
-    color: var(--champagne);
-}
-
-.card-highlight h3 {
-    color: white;
-}
-
-.card-highlight p {
-    color: #D6CBD5;
-}
-
-.card-highlight .card-link {
-    color: var(--champagne);
-}
-
 
 /* FOOTER */
 
 .bhakti-footer {
+    background: #101c30;
+    color: #c8d0dc;
     text-align: center;
-    background: var(--deep-plum);
-    padding: 30px 15px;
-    color: #D6CBD5;
+    padding: 35px 15px 22px;
 }
 
 .footer-name {
     color: white;
-    font-size: 23px;
+    font-size: 24px;
     font-weight: 800;
     letter-spacing: 2px;
+    margin-bottom: 8px;
 }
 
 .footer-name span {
-    color: var(--champagne);
+    color: #e99558;
 }
 
 .bhakti-footer p {
-    color: #C8B9C8;
-    font-size: 12px;
-    margin: 4px 0;
+    color: #b9c2cf;
+    font-size: 13px;
 }
 
 .footer-divider {
-    max-width: 800px;
+    max-width: 500px;
     width: 80%;
     height: 1px;
     background: rgba(255,255,255,0.15);
-    margin: 20px auto;
+    margin: 22px auto;
 }
 
 .bhakti-footer small {
-    color: #B9AAB9;
-    font-size: 11px;
+    color: #9da8b8;
+    font-size: 12px;
 }
 
-
-/* TABLET */
+/* TABLET RESPONSIVE */
 
 @media (max-width: 1050px) {
 
     .bhakti-navbar {
-        flex-wrap: wrap;
-        padding: 15px 0;
+        gap: 15px;
     }
 
     .bhakti-links {
-        gap: 16px;
+        gap: 13px;
+    }
+
+    .bhakti-contact {
+        padding: 10px 13px;
+    }
+
+    .bhakti-hero {
+        gap: 25px;
+    }
+
+    .bhakti-visual {
+        width: 330px;
+        transform: scale(0.9);
+    }
+
+    .bhakti-cards {
+        gap: 15px;
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .bhakti-navbar {
+        min-height: 80px;
+        flex-wrap: wrap;
+    }
+
+    .bhakti-brand > a {
+        font-size: 21px;
+    }
+
+    .brand-details {
+        display: none;
     }
 
     .bhakti-contact {
         display: none;
     }
 
-    .bhakti-hero {
-        gap: 30px;
-    }
-
-    .bhakti-content h1 {
-        font-size: 55px;
-    }
-
-}
-
-
-/* MOBILE */
-
-@media (max-width: 750px) {
-
-    .bhakti-navbar {
-        justify-content: center;
-        flex-wrap: wrap;
-        padding: 15px 0;
-    }
-
-    .bhakti-brand {
-        min-width: 0;
-    }
-
     .bhakti-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
         width: 100%;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 15px 20px;
-        margin: 5px 0;
+        padding: 15px 25px;
+        background: #101c30;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+    }
+
+    .bhakti-links.show {
+        display: flex;
+    }
+
+    .bhakti-links li {
+        width: 100%;
     }
 
     .bhakti-links a {
-        font-size: 12px;
+        display: block;
+        width: 100%;
+        padding: 12px 0;
     }
 
     .bhakti-hero {
-        width: 88%;
-        grid-template-columns: 1fr;
+        min-height: auto;
+        padding: 40px 0;
+        flex-direction: column-reverse;
         text-align: center;
-        padding: 45px 0;
-        gap: 35px;
+        gap: 30px;
+    }
+
+    .bhakti-content {
+        width: 100%;
     }
 
     .bhakti-intro {
         justify-content: center;
+        font-size: 10px;
+        letter-spacing: 2px;
     }
 
-    .bhakti-content h1 {
-        font-size: 48px;
+    .home-heading {
+        font-size: 43px;
+    }
+
+    .bhakti-name {
+        font-size: 20px;
+    }
+
+    .bhakti-role {
+        font-size: 16px;
     }
 
     .bhakti-description {
+        font-size: 14px;
         margin-left: auto;
         margin-right: auto;
     }
 
-    .bhakti-buttons,
+    .bhakti-buttons {
+        justify-content: center;
+    }
+
+    .bhakti-social {
+        text-align: center;
+    }
+
     .bhakti-social-icons {
         justify-content: center;
     }
 
-    .bhakti-social > span {
-        display: block;
-    }
-
     .bhakti-visual {
-        max-width: 400px;
-        height: 430px;
-    }
-
-    .visual-circle {
-        width: 310px;
-        height: 310px;
-    }
-
-    .visual-outline {
-        width: 325px;
-        height: 325px;
+        width: 300px;
+        height: 350px;
+        transform: none;
     }
 
     .bhakti-photo {
-        width: 255px;
-        height: 345px;
+        width: 245px;
+        height: 310px;
     }
 
-    .explore-heading {
-        flex-direction: column;
-        align-items: flex-start;
+    .visual-circle {
+        width: 250px;
+        height: 250px;
+        right: 0;
+    }
+
+    .visual-outline {
+        width: 270px;
+        height: 270px;
+        left: 0;
+    }
+
+    .floating-note {
+        bottom: 0;
+        left: -5px;
+        font-size: 11px;
+    }
+
+    .bhakti-explore {
+        padding: 40px 5%;
+    }
+
+    .explore-heading h2 {
+        font-size: 30px;
     }
 
     .bhakti-cards {
         grid-template-columns: 1fr;
+        gap: 18px;
     }
 
+    .bhakti-card {
+        padding: 25px;
+    }
 }
-
 
 /* SMALL MOBILE */
 
-@media (max-width: 420px) {
+@media (max-width: 400px) {
 
-    .bhakti-brand {
-        padding-left: 10px;
-    }
-
-    .bhakti-brand small {
-        font-size: 9px;
-    }
-
-    .bhakti-links {
-        gap: 12px;
-    }
-
-    .bhakti-content h1 {
-        font-size: 39px;
+    .home-heading {
+        font-size: 35px;
     }
 
     .bhakti-name {
-        font-size: 17px;
+        font-size: 18px;
     }
 
     .bhakti-buttons {
@@ -780,617 +713,20 @@
 
     .bhakti-btn-primary,
     .bhakti-btn-secondary {
-        text-align: center;
+        width: 100%;
     }
 
     .bhakti-visual {
-        height: 380px;
-    }
-
-    .visual-circle {
-        width: 265px;
-        height: 265px;
-    }
-
-    .visual-outline {
-        width: 280px;
-        height: 280px;
+        width: 270px;
+        height: 320px;
     }
 
     .bhakti-photo {
         width: 220px;
-        height: 300px;
-    }
-
-    .floating-note {
-        right: -5px;
-        top: 35px;
-    }
-
-    .photo-label {
-        width: 100%;
-        padding: 11px;
-    }
-
-    .photo-label h3 {
-        font-size: 14px;
-    }
-
-    .photo-label small {
-        font-size: 7px;
+        height: 280px;
     }
 
     .explore-heading h2 {
-        font-size: 30px;
-    }
-
-}
-
-/* ==========================================
-   NEW THEME - NAVY BLUE & ROYAL GOLD
-========================================== */
-
-.bhakti-home {
-    --plum: #101F38;
-    --deep-plum: #0B172B;
-    --rose: #B58A3A;
-    --champagne: #D8B56D;
-    --ivory: #F8F7F3;
-    --white: #FFFFFF;
-    --muted: #727B89;
-    --light-rose: #F3EBD9;
-
-    background: var(--ivory);
-    color: var(--deep-plum);
-}
-
-/* NAVIGATION */
-
-.bhakti-header {
-    background: #0B172B;
-}
-
-.bhakti-logo span {
-    color: #D8B56D;
-}
-
-.bhakti-links a:hover,
-.bhakti-links a.active {
-    color: #D8B56D;
-}
-
-.bhakti-links a::after {
-    background: #D8B56D;
-}
-
-.bhakti-contact {
-    background: #D8B56D;
-    color: #0B172B;
-}
-
-/* HERO */
-
-.bhakti-intro {
-    color: #A77D35;
-}
-
-.bhakti-intro span {
-    background: #D8B56D;
-}
-
-.bhakti-content h1 {
-    color: #101F38;
-}
-
-.bhakti-content h1 span {
-    color: #B58A3A;
-}
-
-.bhakti-name strong {
-    color: #101F38;
-}
-
-.bhakti-role {
-    color: #A77D35;
-}
-
-/* BUTTONS */
-
-.bhakti-btn-primary {
-    background: #101F38;
-    color: white;
-}
-
-.bhakti-btn-primary:hover {
-    background: #B58A3A;
-    color: white;
-}
-
-.bhakti-btn-secondary {
-    border-color: #101F38;
-    color: #101F38;
-}
-
-.bhakti-btn-secondary:hover {
-    background: #101F38;
-    color: white;
-}
-
-/* SOCIAL ICONS */
-
-.bhakti-social-icons a {
-    color: #101F38;
-    border-color: #D8B56D;
-}
-
-.bhakti-social-icons a:hover {
-    background: #101F38;
-    color: #D8B56D;
-    border-color: #101F38;
-}
-
-/* REMOVE OLD PHOTO DECORATIONS */
-
-.visual-circle,
-.visual-outline,
-.decorative-letter,
-.floating-note {
-    display: none;
-}
-
-/* NEW PHOTO FRAME */
-
-.bhakti-visual {
-    max-width: 470px;
-    height: 490px;
-    background: transparent;
-}
-
-.bhakti-photo {
-    width: 330px;
-    height: 405px;
-    padding: 7px;
-    background: white;
-    border: 1px solid #C6A15A;
-    border-radius: 8px;
-    box-shadow:
-        12px 12px 0 rgba(181, 138, 58, 0.16),
-        0 15px 35px rgba(11, 23, 43, 0.12);
-    overflow: hidden;
-    margin-top: -20px;
-}
-
-.bhakti-photo img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center top;
-    border-radius: 4px;
-}
-
-/* PHOTO CAPTION */
-
-.photo-label {
-    background: #101F38;
-    border-left: 3px solid #D8B56D;
-    bottom: 5px;
-    width: 88%;
-}
-
-.photo-label > span,
-.photo-label > i {
-    color: #D8B56D;
-}
-
-/* EXPLORE SECTION */
-
-.explore-label {
-    color: #A77D35;
-}
-
-.explore-heading h2 {
-    color: #101F38;
-}
-
-.explore-heading h2 span {
-    color: #B58A3A;
-}
-
-/* CARDS */
-
-.bhakti-card {
-    background: white;
-    border: 1px solid #E8E2D5;
-    border-radius: 8px;
-}
-
-.bhakti-card:hover {
-    border-color: #C6A15A;
-    box-shadow: 0 15px 35px rgba(16, 31, 56, 0.10);
-}
-
-.card-icon {
-    background: #F4EED F;
-    color: #A77D35;
-}
-
-.card-heading i,
-.card-link {
-    color: #A77D35;
-}
-
-.bhakti-card h3 {
-    color: #101F38;
-}
-
-/* MIDDLE CARD */
-
-.bhakti-card.card-highlight {
-    background: #101F38;
-    border-color: #101F38;
-}
-
-.card-highlight .card-icon {
-    background: rgba(216,181,109,0.15);
-    color: #D8B56D;
-}
-
-.card-highlight .card-link,
-.card-highlight .card-heading i {
-    color: #D8B56D;
-}
-
-/* FOOTER */
-
-.bhakti-footer {
-    background: #0B172B;
-}
-
-.footer-name span {
-    color: #D8B56D;
-}
-
-/* RESPONSIVE PHOTO */
-
-@media (max-width: 750px) {
-    .bhakti-photo {
-        width: 275px;
-        height: 350px;
-    }
-
-    .bhakti-visual {
-        height: 420px;
-    }
-}
-
-@media (max-width: 420px) {
-    .bhakti-photo {
-        width: 235px;
-        height: 310px;
-    }
-}
-
-/* ==========================================
-   FINAL HOMEPAGE REFINEMENTS
-========================================== */
-
-/* Keep welcome heading */
-
-.bhakti-intro {
-    color: #A77D35;
-    font-size: 12px;
-    letter-spacing: 2.5px;
-}
-
-/* Remove photo caption completely */
-
-.photo-label {
-    display: none;
-}
-
-/* Clean profile image */
-
-.bhakti-photo {
-    margin-top: 0;
-    width: 330px;
-    height: 405px;
-    border: 1px solid #C6A15A;
-    border-radius: 5px;
-    padding: 7px;
-    background: #fff;
-    box-shadow: 10px 10px 0 rgba(181,138,58,0.15);
-}
-
-/* Explore heading - larger typography */
-
-.explore-heading {
-    margin-bottom: 35px;
-    justify-content: flex-start;
-}
-
-.explore-heading h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(42px, 5.3vw, 74px);
-    line-height: 1.12;
-    font-weight: 700;
-    letter-spacing: -1.5px;
-    color: #101F38;
-    margin: 0;
-}
-
-.explore-heading h2 span {
-    color: #B58A3A;
-    font-style: italic;
-}
-
-/* All three cards should look equal */
-
-.bhakti-card,
-.bhakti-card.card-highlight {
-    background: #FFFFFF;
-    border: 1px solid #E8E2D5;
-    color: #101F38;
-}
-
-.bhakti-card h3,
-.card-highlight h3 {
-    color: #101F38;
-}
-
-.bhakti-card p,
-.card-highlight p {
-    color: #727B89;
-}
-
-.card-highlight .card-heading span {
-    color: #A49AA3;
-}
-
-.card-highlight .card-heading i,
-.card-highlight .card-link {
-    color: #A77D35;
-}
-
-.card-highlight .card-icon {
-    background: #F3EBD9;
-    color: #A77D35;
-}
-
-.bhakti-card:hover,
-.bhakti-card.card-highlight:hover {
-    background: #FFFFFF;
-    border-color: #C6A15A;
-}
-
-/* Mobile heading */
-
-@media (max-width: 750px) {
-    .explore-heading h2 {
-        font-size: 43px;
-    }
-}
-
-
-/* NAME HIGHLIGHT */
-.bhakti-name {
-    font-size: 27px !important;
-    font-weight: 600;
-    color: #26364F;
-    margin: 22px 0 12px;
-}
-
-.bhakti-name strong {
-    display: inline-block;
-    font-size: 36px !important;
-    font-weight: 800;
-    color: #B58A3A;
-    letter-spacing: 0.5px;
-    text-shadow: 0 2px 8px rgba(181, 138, 58, 0.15);
-}
-
-/* COURSE HIGHLIGHT */
-.bhakti-role {
-    display: inline-block;
-    font-size: 22px !important;
-    font-weight: 800 !important;
-    color: #0B172B !important;
-    background: #F3EBD9;
-    border-left: 5px solid #B58A3A;
-    padding: 12px 18px;
-    border-radius: 5px;
-    margin: 8px 0 18px;
-}
-
-/* DESCRIPTION */
-.bhakti-description {
-    font-size: 18px !important;
-    line-height: 1.8;
-    color: #596477;
-    max-width: 650px;
-}
-
-/* RESUME AND CONTACT BUTTONS */
-.bhakti-content .btn,
-.bhakti-content a {
-    font-size: 17px;
-}
-
-/* FIND ME ON */
-.bhakti-social {
-    margin-top: 30px;
-}
-
-.bhakti-social h4,
-.bhakti-social .social-title {
-    font-size: 16px;
-    font-weight: 800;
-    letter-spacing: 2px;
-    color: #B58A3A;
-}
-
-/* MOBILE RESPONSIVE */
-@media (max-width: 650px) {
-    .bhakti-name {
-        font-size: 23px !important;
-    }
-
-    .bhakti-name strong {
-        font-size: 29px !important;
-    }
-
-    .bhakti-role {
-        font-size: 18px !important;
-    }
-
-    .bhakti-description {
-        font-size: 16px !important;
-    }
-}
-
-/* =====================================
-   BHAKTI NAME AND COURSE HIGHLIGHT
-===================================== */
-
-.bhakti-name {
-    font-size: 27px !important;
-    font-weight: 600;
-    color: #26364F;
-    margin: 22px 0 14px;
-    line-height: 1.5;
-}
-
-.bhakti-name strong {
-    display: inline-block;
-    font-size: 37px !important;
-    font-weight: 800;
-    color: #B58A3A;
-    letter-spacing: 0.5px;
-}
-
-/* COURSE */
-.bhakti-role {
-    display: inline-flex !important;
-    align-items: center;
-    gap: 12px;
-    font-size: 21px !important;
-    font-weight: 800 !important;
-    color: #0B172B !important;
-    background: #F3EBD9;
-    border-left: 5px solid #B58A3A;
-    padding: 13px 19px;
-    border-radius: 5px;
-    margin: 8px 0 20px;
-}
-
-/* DESCRIPTION */
-.bhakti-description {
-    font-size: 18px !important;
-    line-height: 1.8;
-    color: #596477;
-    max-width: 650px;
-}
-
-/* FIND ME ON */
-.bhakti-social > span {
-    font-size: 16px;
-    font-weight: 800;
-    letter-spacing: 2px;
-    color: #B58A3A;
-}
-
-/* MOBILE */
-@media (max-width: 650px) {
-
-    .bhakti-name {
-        font-size: 23px !important;
-    }
-
-    .bhakti-name strong {
-        font-size: 29px !important;
-    }
-
-    .bhakti-role {
-        font-size: 17px !important;
-        flex-wrap: wrap;
-    }
-
-    .bhakti-description {
-        font-size: 16px !important;
-    }
-}
-
-/* =====================================
-   NAVBAR BRAND - LARGE FONT DESIGN
-===================================== */
-
-.bhakti-brand {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 5px;
-    min-width: 260px;
-}
-
-/* NAME */
-.bhakti-brand h3 {
-    font-family: 'Playfair Display', serif;
-    font-size: 32px !important;
-    font-weight: 800 !important;
-    color: #E0BC72 !important;
-    letter-spacing: 0.5px;
-    line-height: 1.3;
-    margin: 0;
-}
-
-/* PERSONAL PORTFOLIO */
-.bhakti-brand p {
-    font-size: 19px !important;
-    font-weight: 700 !important;
-    color: #FFFFFF !important;
-    letter-spacing: 1px;
-    margin: 0;
-    line-height: 1.4;
-}
-
-/* COMPUTER SCIENCE ENGINEERING */
-.bhakti-brand small {
-    display: block;
-    font-size: 16px !important;
-    font-weight: 600 !important;
-    color: #D8B56D !important;
-    letter-spacing: 0.7px;
-    margin: 0;
-    line-height: 1.5;
-}
-
-/* NAVIGATION FONT SIZE */
-.bhakti-links a {
-    font-size: 17px !important;
-    font-weight: 700 !important;
-}
-
-/* CONNECT BUTTON */
-.bhakti-contact {
-    font-size: 16px !important;
-    font-weight: 800 !important;
-    padding: 14px 22px;
-}
-
-/* MOBILE RESPONSIVE */
-@media (max-width: 650px) {
-    .bhakti-brand h3 {
-        font-size: 27px !important;
-    }
-
-    .bhakti-brand p {
-        font-size: 17px !important;
-    }
-
-    .bhakti-brand small {
-        font-size: 14px !important;
-    }
-
-    .bhakti-links a {
-        font-size: 15px !important;
+        font-size: 27px;
     }
 }
