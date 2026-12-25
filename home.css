@@ -583,6 +583,49 @@
     .bhakti-links {
         gap: 12px;
     }
+   
+/* REMOVE FLOATING NOTE */
+.floating-note {
+    display: none !important;
+}
+
+/* REMOVE EXTRA HERO SPACE */
+.bhakti-hero {
+    min-height: auto !important;
+    padding-bottom: 25px !important;
+    margin-bottom: 0 !important;
+}
+
+/* REDUCE SPACE BEFORE EXPLORE SECTION */
+.bhakti-explore {
+    margin-top: 0 !important;
+    padding-top: 25px !important;
+}
+
+/* NEW PHOTO BORDER */
+.bhakti-photo {
+    border: 2px solid #d8c2a5 !important;
+    border-radius: 18px !important;
+    padding: 5px !important;
+    box-shadow: 0 8px 22px rgba(16, 28, 48, 0.10) !important;
+    overflow: hidden;
+}
+
+/* PHOTO */
+.bhakti-photo img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 13px !important;
+}
+
+/* REMOVE OLD DECORATIVE OUTLINES */
+.visual-circle,
+.visual-outline {
+    display: none !important;
+}
+
 
     .bhakti-links a {
         font-size: 13px;
